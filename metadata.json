@@ -1,0 +1,6 @@
+{
+  "name": "中醫國考刷題複習",
+  "description": "專為平板與手機優化的純前端中醫師國家考試刷題複習工具，提供護眼雙色主題、分屏讀圖、燈箱縮放、模擬考計時、錯題本筆記與全題庫檢索。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

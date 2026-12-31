@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#3B6E8C" />
+  <rect x="44" y="44" width="424" height="424" rx="76" fill="none" stroke="#F6F4EE" stroke-opacity="0.28" stroke-width="10" />
+  <!-- Minimalist Open Medical Scroll / TCM Seal Emblem -->
+  <g fill="none" stroke="#F6F4EE" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer seal frame -->
+    <rect x="132" y="124" width="248" height="264" rx="34" />
+    <!-- Vertical spine ("中" axis) -->
+    <line x1="256" y1="86" x2="256" y2="426" />
+    <!-- Horizontal clinical cross-bar -->
+    <line x1="176" y1="256" x2="336" y2="256" />
+    <!-- Inner subtle corners -->
+    <line x1="184" y1="182" x2="220" y2="182" />
+    <line x1="292" y1="182" x2="328" y2="182" />
+    <line x1="184" y1="330" x2="220" y2="330" />
+    <line x1="292" y1="330" x2="328" y2="330" />
+  </g>
+</svg>
