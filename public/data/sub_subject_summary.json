@@ -1,0 +1,54 @@
+{
+  "S1": {
+    "subject_name": "中醫臨床醫學（一）",
+    "total": 480,
+    "by_sub_subject": {
+      "傷寒論（學）": 96,
+      "金匱要略": 72,
+      "溫病學": 97,
+      "中醫診斷學": 91,
+      "中醫證治學": 124
+    },
+    "by_source": {
+      "contiguous_boundary": 480
+    }
+  },
+  "S2": {
+    "subject_name": "中醫臨床醫學（二）",
+    "total": 480,
+    "by_sub_subject": {
+      "中醫內科學": 288,
+      "中醫婦科學": 98,
+      "中醫兒科學": 94
+    },
+    "by_source": {
+      "112-115_pdf": 399,
+      "contiguous_boundary": 81
+    }
+  },
+  "S3": {
+    "subject_name": "中醫臨床醫學（三）",
+    "total": 480,
+    "by_sub_subject": {
+      "中醫外科學": 121,
+      "中醫傷科學": 240,
+      "中醫五官科學": 119
+    },
+    "by_source": {
+      "112-115_pdf": 398,
+      "contiguous_boundary": 82
+    }
+  },
+  "S4": {
+    "subject_name": "中醫臨床醫學（四）",
+    "total": 480,
+    "by_sub_subject": {
+      "基礎針灸學": 345,
+      "針灸治療學": 135
+    },
+    "by_source": {
+      "contiguous_boundary": 128,
+      "112-115_pdf": 352
+    }
+  }
+}
