@@ -56,16 +56,16 @@
       "data_file": "high_yield_S2.json",
       "markdown_file": "精華考點_中醫臨床醫學（二）.md",
       "total_questions": 480,
-      "total_modules": 15,
-      "total_cards": 63,
-      "total_linked_questions": 479,
+      "total_modules": 17,
+      "total_cards": 74,
+      "total_linked_questions": 480,
       "sub_subjects": [
         {
           "sub_subject": "中醫內科學",
           "question_count": 288,
-          "module_count": 5,
-          "card_count": 22,
-          "linked_unique_questions": 287
+          "module_count": 7,
+          "card_count": 33,
+          "linked_unique_questions": 288
         },
         {
           "sub_subject": "中醫婦科學",
@@ -122,15 +122,15 @@
       "data_file": "high_yield_S4.json",
       "markdown_file": "精華考點_中醫臨床醫學（四）.md",
       "total_questions": 480,
-      "total_modules": 10,
-      "total_cards": 41,
+      "total_modules": 12,
+      "total_cards": 53,
       "total_linked_questions": 480,
       "sub_subjects": [
         {
           "sub_subject": "基礎針灸學",
           "question_count": 345,
-          "module_count": 5,
-          "card_count": 20,
+          "module_count": 7,
+          "card_count": 32,
           "linked_unique_questions": 345
         },
         {
@@ -146,8 +146,8 @@
   "totals": {
     "subjects": 4,
     "sub_subjects": 13,
-    "modules": 67,
-    "cards": 282,
-    "linked_unique_questions": 1919
+    "modules": 71,
+    "cards": 305,
+    "linked_unique_questions": 1920
   }
 }

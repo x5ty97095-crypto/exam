@@ -10,10 +10,10 @@
 | :--- | :---: | :--- |
 | `high_yield_index.json` | 4 KB | 輕量總覽目錄（各科／子科目統計與分科檔案路徑），適合首頁與側邊欄初始載入 |
 | `high_yield_S1.json` | 333 KB | 中醫臨床醫學（一）：5 子科、25 單元、104 張考點卡（串聯 480 題） |
-| `high_yield_S2.json` | 219 KB | 中醫臨床醫學（二）：3 子科、15 單元、63 張考點卡（串聯 479 題） |
+| `high_yield_S2.json` | 290 KB | 中醫臨床醫學（二）：3 子科、17 單元、74 張考點卡（內科細拆 7 單元 33 卡；串聯 480 題） |
 | `high_yield_S3.json` | 280 KB | 中醫臨床醫學（三）：3 子科、17 單元、74 張考點卡（傷科細拆 7 單元 33 卡；串聯 480 題） |
-| `high_yield_S4.json` | 164 KB | 中醫臨床醫學（四）：2 子科、10 單元、41 張考點卡（串聯 480 題） |
-| `high_yield_all.json` | 1.0 MB | 全四科單一合併檔（含 `manifest` 與 `subjects` 陣列），適合一次快取或後端匯入 |
+| `high_yield_S4.json` | 250 KB | 中醫臨床醫學（四）：2 子科、12 單元、53 張考點卡（基礎針灸細拆 7 單元 32 卡；串聯 480 題） |
+| `high_yield_all.json` | 1.2 MB | 全四科單一合併檔（含 `manifest` 與 `subjects` 陣列，共 71 單元、305 張考點卡、1,920 題 100% 串聯） |
 
 ---
 
@@ -114,7 +114,7 @@ with open("public/data/high_yield/high_yield_all.json", encoding="utf-8") as f:
     data = json.load(f)
 
 print(data["manifest"]["totals"])
-# {'subjects': 4, 'sub_subjects': 13, 'modules': 65, 'cards': 269, 'linked_unique_questions': 1919}
+# {'subjects': 4, 'sub_subjects': 13, 'modules': 71, 'cards': 305, 'linked_unique_questions': 1920}
 ```
 
 ---
