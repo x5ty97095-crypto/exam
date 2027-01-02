@@ -1,0 +1,153 @@
+{
+  "title": "專技高考中醫師（二）考前速讀精華考點資料庫（113-1 ～ 115-2）",
+  "schema_version": "1.0.0",
+  "source_coverage": "1131–1152（全 4 科、13 子科目、1,920 題）",
+  "subjects": [
+    {
+      "subject_no": 1,
+      "subject_name": "中醫臨床醫學（一）",
+      "data_file": "high_yield_S1.json",
+      "markdown_file": "精華考點_中醫臨床醫學（一）.md",
+      "total_questions": 480,
+      "total_modules": 25,
+      "total_cards": 104,
+      "total_linked_questions": 480,
+      "sub_subjects": [
+        {
+          "sub_subject": "傷寒論（學）",
+          "question_count": 96,
+          "module_count": 5,
+          "card_count": 20,
+          "linked_unique_questions": 96
+        },
+        {
+          "sub_subject": "金匱要略",
+          "question_count": 72,
+          "module_count": 5,
+          "card_count": 22,
+          "linked_unique_questions": 72
+        },
+        {
+          "sub_subject": "溫病學",
+          "question_count": 97,
+          "module_count": 5,
+          "card_count": 20,
+          "linked_unique_questions": 97
+        },
+        {
+          "sub_subject": "中醫診斷學",
+          "question_count": 91,
+          "module_count": 5,
+          "card_count": 21,
+          "linked_unique_questions": 91
+        },
+        {
+          "sub_subject": "中醫證治學",
+          "question_count": 124,
+          "module_count": 5,
+          "card_count": 21,
+          "linked_unique_questions": 124
+        }
+      ]
+    },
+    {
+      "subject_no": 2,
+      "subject_name": "中醫臨床醫學（二）",
+      "data_file": "high_yield_S2.json",
+      "markdown_file": "精華考點_中醫臨床醫學（二）.md",
+      "total_questions": 480,
+      "total_modules": 15,
+      "total_cards": 63,
+      "total_linked_questions": 479,
+      "sub_subjects": [
+        {
+          "sub_subject": "中醫內科學",
+          "question_count": 288,
+          "module_count": 5,
+          "card_count": 22,
+          "linked_unique_questions": 287
+        },
+        {
+          "sub_subject": "中醫婦科學",
+          "question_count": 98,
+          "module_count": 5,
+          "card_count": 20,
+          "linked_unique_questions": 98
+        },
+        {
+          "sub_subject": "中醫兒科學",
+          "question_count": 94,
+          "module_count": 5,
+          "card_count": 21,
+          "linked_unique_questions": 94
+        }
+      ]
+    },
+    {
+      "subject_no": 3,
+      "subject_name": "中醫臨床醫學（三）",
+      "data_file": "high_yield_S3.json",
+      "markdown_file": "精華考點_中醫臨床醫學（三）.md",
+      "total_questions": 480,
+      "total_modules": 15,
+      "total_cards": 61,
+      "total_linked_questions": 480,
+      "sub_subjects": [
+        {
+          "sub_subject": "中醫外科學",
+          "question_count": 121,
+          "module_count": 5,
+          "card_count": 21,
+          "linked_unique_questions": 121
+        },
+        {
+          "sub_subject": "中醫傷科學",
+          "question_count": 240,
+          "module_count": 5,
+          "card_count": 20,
+          "linked_unique_questions": 240
+        },
+        {
+          "sub_subject": "中醫五官科學",
+          "question_count": 119,
+          "module_count": 5,
+          "card_count": 20,
+          "linked_unique_questions": 119
+        }
+      ]
+    },
+    {
+      "subject_no": 4,
+      "subject_name": "中醫臨床醫學（四）",
+      "data_file": "high_yield_S4.json",
+      "markdown_file": "精華考點_中醫臨床醫學（四）.md",
+      "total_questions": 480,
+      "total_modules": 10,
+      "total_cards": 41,
+      "total_linked_questions": 480,
+      "sub_subjects": [
+        {
+          "sub_subject": "基礎針灸學",
+          "question_count": 345,
+          "module_count": 5,
+          "card_count": 20,
+          "linked_unique_questions": 345
+        },
+        {
+          "sub_subject": "針灸治療學",
+          "question_count": 135,
+          "module_count": 5,
+          "card_count": 21,
+          "linked_unique_questions": 135
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "subjects": 4,
+    "sub_subjects": 13,
+    "modules": 65,
+    "cards": 269,
+    "linked_unique_questions": 1919
+  }
+}
