@@ -89,8 +89,8 @@
       "data_file": "high_yield_S3.json",
       "markdown_file": "精華考點_中醫臨床醫學（三）.md",
       "total_questions": 480,
-      "total_modules": 15,
-      "total_cards": 61,
+      "total_modules": 17,
+      "total_cards": 74,
       "total_linked_questions": 480,
       "sub_subjects": [
         {
@@ -103,8 +103,8 @@
         {
           "sub_subject": "中醫傷科學",
           "question_count": 240,
-          "module_count": 5,
-          "card_count": 20,
+          "module_count": 7,
+          "card_count": 33,
           "linked_unique_questions": 240
         },
         {
@@ -146,8 +146,8 @@
   "totals": {
     "subjects": 4,
     "sub_subjects": 13,
-    "modules": 65,
-    "cards": 269,
+    "modules": 67,
+    "cards": 282,
     "linked_unique_questions": 1919
   }
 }
